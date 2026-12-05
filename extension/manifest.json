@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Garimpo · Salvos do Instagram",
+  "version": "1.0.0",
+  "description": "Exporte os posts à vista na sua página de Salvos para revisar no Garimpo.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Garimpo · Exportar salvos",
+    "default_popup": "popup.html"
+  }
+}
